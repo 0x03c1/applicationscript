@@ -1,6 +1,6 @@
 def calcular_media(notas):
     if not notas:
-        raise ValueError("A lista de notas não pode estar vazia.")
+        raise ValueError("A lista de numeros não pode estar vazia.")
     return sum(notas) / len(notas)
 
 
@@ -11,7 +11,7 @@ def main():
         notas.append(nota)
 
     media = calcular_media(notas)
-    print(f"A média das notas é: {media:.2f}")
+    print(f"A média das numeros é: {media:.2f}")
 
 
 if __name__ == "__main__":
