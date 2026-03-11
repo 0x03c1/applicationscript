@@ -7,7 +7,7 @@ def calcular_media(notas):
 def main():
     notas = []
     for i in range(1, 5):
-        nota = float(input(f"Digite a nota {i}: "))
+        nota = float(input(f"Digite um numero {i}: "))
         notas.append(nota)
 
     media = calcular_media(notas)
