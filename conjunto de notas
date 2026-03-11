@@ -1,0 +1,5 @@
+input(" nota_1?")
+input ("nota_2?")
+input("nota_3?")
+soma(nota_1,nota_2,nota_3)
+print= soma
