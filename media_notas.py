@@ -1,6 +1,6 @@
 def calcular_media(notas):
     if not notas:
-        raise ValueError("A lista de notas não pode estar vazia.")
+        raise ValueError("A lista de notas deve estar preenchida.")
     return sum(notas) / len(notas)
 
 
